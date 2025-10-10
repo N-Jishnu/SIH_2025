@@ -22,11 +22,11 @@ These instructions will help you set up the project locally.
 ### Prerequisites
 
 - Git  
-- Node.js / npm (if there's frontend / JS)  
-- Python / required libraries (if ML / backend uses Python)  
+- Node.js / 
+- Python / required libraries  
 
 ### Setup
 
 1. Clone the repository  
    ```bash
-   git clone https://github.com/N-Jishnu/SH_2025.git
+   git clone https://github.com/N-Jishnu/SIH_2025.git
